@@ -1,0 +1,24 @@
+body{
+    background-color: rgb(255, 255, 255);
+}
+p{
+    font-size: 50px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: blue;
+    text-align: center;
+}
+.bb{
+    border: solid 5px blue;
+    font-size: 24px;
+    padding: 10px 5px;
+    text-decoration: none;
+    border-radius: 50%;
+    background-color: orange;
+}
+.bb:hover{
+    background-color: blue;
+    border-color: orange;
+    color: orange;
+    font-weight: 700;
+    box-shadow: 0 0 20px blue;
+}
